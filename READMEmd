@@ -1,0 +1,236 @@
+# 🌸 Employee Management System
+
+A modern **Employee Management System** built using **HTML, CSS, and JavaScript**. The application provides separate dashboards for administrators and employees, allowing efficient employee management and task tracking through a clean and responsive user interface.
+
+---
+
+## 📌 Features
+
+### 👨‍💼 Admin Module
+- Secure Admin Login
+- Dashboard with statistics
+- Add new employees
+- View employee list
+- Assign tasks to employees
+- Set task priority (Low, Medium, High)
+- Set task status
+- Manage all tasks
+- Delete employees
+- Logout functionality
+
+### 👩‍💻 Employee Module
+- Secure Employee Login
+- View assigned tasks
+- Update task status
+- View completed tasks
+- Track pending tasks
+- Logout functionality
+
+---
+
+## 🎨 User Interface
+
+- Modern Dark Pink Theme
+- Responsive Design
+- Glassmorphism Effects
+- Interactive Dashboard Cards
+- Animated Buttons
+- Stylish Tables
+- Sidebar Navigation
+- Mobile Friendly Layout
+
+---
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- Local Storage
+- Google Fonts (Poppins)
+- Font Awesome Icons
+
+---
+
+## 📂 Project Structure
+
+```
+Employee-Management-System/
+│
+├── index.html
+├── admin.html
+├── employee.html
+│
+├── style.css
+│
+├── script.js
+├── admin.js
+├── employee.js
+│
+└── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/yourusername/Employee-Management-System.git
+```
+
+### 2. Open the Project
+
+Open the project folder in **Visual Studio Code**.
+
+### 3. Run the Application
+
+Simply open
+
+```
+index.html
+```
+
+in your browser.
+
+No additional installation is required.
+
+---
+
+## 🔑 Login Credentials
+
+### Admin
+
+```
+Username : admin
+Password : admin123
+```
+
+### Employee
+
+Use the employee credentials created by the administrator.
+
+---
+
+## 📊 Dashboard Features
+
+### Admin Dashboard
+
+- Employee Statistics
+- Task Statistics
+- Employee Management
+- Task Assignment
+- Task Monitoring
+
+### Employee Dashboard
+
+- Assigned Tasks
+- Completed Tasks
+- Pending Tasks
+- Task Status Updates
+
+---
+
+## 📱 Responsive Design
+
+The application works on:
+
+- Desktop
+- Laptop
+- Tablet
+- Mobile Devices
+
+---
+
+## 💡 Future Improvements
+
+- Database Integration (MySQL)
+- PHP/Node.js Backend
+- Authentication System
+- Email Notifications
+- Search Employees
+- Filter Tasks
+- User Profile
+- Task Deadline
+- File Upload
+- Charts & Analytics
+- Dark/Light Mode
+- Role-Based Authentication
+
+---
+
+## 📸 Screenshots
+
+Add screenshots of:
+
+- Login Page
+- Admin Dashboard
+- Employee Dashboard
+
+inside a folder named:
+
+```
+screenshots/
+```
+
+Example:
+
+```
+screenshots/login.png
+
+screenshots/admin-dashboard.png
+
+screenshots/employee-dashboard.png
+```
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome.
+
+1. Fork the repository
+2. Create a new branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit changes
+
+```bash
+git commit -m "Added new feature"
+```
+
+4. Push the branch
+
+```bash
+git push origin feature-name
+```
+
+5. Create a Pull Request
+
+---
+
+## 👩‍💻 Author
+
+**Anushka Chaudhary
+
+ BCA Student
+
+---
+
+## 📜 License
+
+This project is developed for educational purposes.
+
+Feel free to use and modify it for learning.
+
+---
+
+## ⭐ Support
+
+If you found this project useful, consider giving it a ⭐ on GitHub.
+
+It helps others discover the project and motivates future improvements.
