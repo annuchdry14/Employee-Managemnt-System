@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ================= SIDEBAR ================= -->
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <i class="fa-solid fa-users-gear"></i>
+
+        <h2>EMS</h2>
+
+    </div>
+
+    <ul>
+
+        <li class="active">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            Dashboard
+
+        </li>
+
+        <li>
+
+            <i class="fa-solid fa-user-plus"></i>
+
+            Employees
+
+        </li>
+
+        <li>
+
+            <i class="fa-solid fa-list-check"></i>
+
+            Tasks
+
+        </li>
+
+        <li>
+
+            <i class="fa-solid fa-chart-pie"></i>
+
+            Reports
+
+        </li>
+
+        <li onclick="logout()">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+
+        </li>
+
+    </ul>
+
+</div>
+
+
+<!-- ================= MAIN CONTENT ================= -->
+
+<div class="main-content">
+
+
+<header class="topbar">
+
+<div>
+
+<h1>Admin Dashboard</h1>
+
+<p>
+Welcome back, Administrator
+</p>
+
+</div>
+
+
+<div class="profile">
+
+<div class="profile-text">
+
+<h3>Administrator</h3>
+
+<span>System Manager</span>
+
+</div>
+
+<img
+src="https://ui-avatars.com/api/?name=Admin&background=ff4fa3&color=fff"
+alt="Admin">
+
+</div>
+
+</header>
+
+
+
+<!-- ================= STATISTICS ================= -->
+
+<div class="dashboard">
+
+<div class="card">
+
+<div class="card-icon">
+
+<i class="fa-solid fa-users"></i>
+
+</div>
+
+<div>
+
+<h3>Total Employees</h3>
+
+<p id="employeeCount">0</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<div class="card-icon">
+
+<i class="fa-solid fa-list-check"></i>
+
+</div>
+
+<div>
+
+<h3>Total Tasks</h3>
+
+<p id="taskCount">0</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<div class="card-icon">
+
+<i class="fa-solid fa-circle-check"></i>
+
+</div>
+
+<div>
+
+<h3>Completed</h3>
+
+<p id="completedCount">0</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<div class="card-icon">
+
+<i class="fa-solid fa-clock"></i>
+
+</div>
+
+<div>
+
+<h3>Pending</h3>
+
+<p id="pendingCount">0</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="container">
+    <!-- ================= QUICK ACTIONS ================= -->
+
+<div class="action-grid">
+
+    <!-- Add Employee -->
+
+    <section class="box">
+
+        <div class="section-title">
+
+            <i class="fa-solid fa-user-plus"></i>
+
+            <h2>Add Employee</h2>
+
+        </div>
+
+        <div class="form-grid">
+
+            <div>
+
+                <label>Employee Name</label>
+
+                <input
+                    type="text"
+                    id="empName"
+                    placeholder="Enter Employee Name">
+
+            </div>
+
+            <div>
+
+                <label>Username</label>
+
+                <input
+                    type="text"
+                    id="empUsername"
+                    placeholder="Create Username">
+
+            </div>
+
+            <div>
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    id="empPassword"
+                    placeholder="Create Password">
+
+            </div>
+
+        </div>
+
+        <button onclick="addEmployee()">
+
+            <i class="fa-solid fa-user-plus"></i>
+
+            Add Employee
+
+        </button>
+
+    </section>
+
+
+
+    <!-- Quick Statistics -->
+
+    <section class="box">
+
+        <div class="section-title">
+
+            <i class="fa-solid fa-chart-simple"></i>
+
+            <h2>Quick Overview</h2>
+
+        </div>
+
+        <div class="overview">
+
+            <div class="overview-item">
+
+                <i class="fa-solid fa-users"></i>
+
+                <div>
+
+                    <h4>Total Employees</h4>
+
+                    <span id="employeeCount2">Active Team</span>
+
+                </div>
+
+            </div>
+
+            <div class="overview-item">
+
+                <i class="fa-solid fa-list-check"></i>
+
+                <div>
+
+                    <h4>Task Management</h4>
+
+                    <span>Create & Assign Tasks</span>
+
+                </div>
+
+            </div>
+
+            <div class="overview-item">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <div>
+
+                    <h4>Progress Tracking</h4>
+
+                    <span>Monitor Completion</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+
+
+<!-- ================= EMPLOYEE TABLE ================= -->
+
+<section class="box">
+
+<div class="section-title">
+
+<i class="fa-solid fa-users"></i>
+
+<h2>Employee Directory</h2>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Employee Name</th>
+
+<th>Username</th>
+
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="employeeTable">
+
+</tbody>
+
+</table>
+
+</section>
+
+
+
+<!-- ================= CREATE TASK ================= -->
+
+<section class="box">
+
+<div class="section-title">
+
+<i class="fa-solid fa-list-check"></i>
+
+<h2>Create New Task</h2>
+
+</div>
+
+<div class="form-grid">
+
+<div>
+
+<label>Task Title</label>
+
+<input
+type="text"
+id="taskTitle"
+placeholder="Enter Task Title">
+
+</div>
+
+<div>
+
+<label>Assign Employee</label>
+
+<select id="assignEmployee">
+
+<option value="">
+
+Select Employee
+
+</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label>Priority</label>
+
+<select id="taskPriority">
+
+<option>Low</option>
+
+<option>Medium</option>
+
+<option>High</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label>Status</label>
+
+<select id="taskStatus">
+
+<option>Pending</option>
+
+<option>In Progress</option>
+
+<option>Completed</option>
+
+</select>
+
+</div>
+
+</div>
+
+<button onclick="addTask()">
+
+<i class="fa-solid fa-paper-plane"></i>
+
+Assign Task
+
+</button>
+
+</section>
+<!-- ================= TASK LIST ================= -->
+
+<section class="box">
+
+    <div class="section-title">
+
+        <i class="fa-solid fa-list-check"></i>
+
+        <h2>Task Management</h2>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+
+                <th>Task</th>
+
+                <th>Employee</th>
+
+                <th>Priority</th>
+
+                <th>Status</th>
+
+                <th>Action</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="taskTable">
+
+        </tbody>
+
+    </table>
+
+</section>
+
+
+
+<!-- ================= DASHBOARD BOTTOM ================= -->
+
+<div class="bottom-grid">
+
+    <!-- Recent Activity -->
+
+    <section class="box">
+
+        <div class="section-title">
+
+            <i class="fa-solid fa-clock-rotate-left"></i>
+
+            <h2>Recent Activity</h2>
+
+        </div>
+
+        <div class="activity">
+
+            <div class="activity-item">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                <div>
+
+                    <h4>Employee Management</h4>
+
+                    <p>Add new employees and manage existing accounts.</p>
+
+                </div>
+
+            </div>
+
+            <div class="activity-item">
+
+                <i class="fa-solid fa-list-check"></i>
+
+                <div>
+
+                    <h4>Task Assignment</h4>
+
+                    <p>Create tasks and assign them to employees.</p>
+
+                </div>
+
+            </div>
+
+            <div class="activity-item">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                <div>
+
+                    <h4>Performance Tracking</h4>
+
+                    <p>Monitor pending and completed tasks in real time.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Admin Information -->
+
+    <section class="box">
+
+        <div class="section-title">
+
+            <i class="fa-solid fa-user-shield"></i>
+
+            <h2>Administrator</h2>
+
+        </div>
+
+        <div class="admin-profile">
+
+            <img
+
+            src="https://ui-avatars.com/api/?name=Admin&background=ff4fa3&color=ffffff&size=180"
+
+            alt="Admin">
+
+            <h3>System Administrator</h3>
+
+            <p>Manage employees, assign tasks, and monitor work progress from one dashboard.</p>
+
+            <button onclick="logout()">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Logout
+
+            </button>
+
+        </div>
+
+    </section>
+
+</div>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+
+        <i class="fa-solid fa-heart"></i>
+
+        Employee Management System
+
+        &nbsp;|&nbsp;
+
+        Designed with ❤️ using HTML, CSS & JavaScript
+
+    </p>
+
+</footer>
+
+</div>
+
+<!-- End Main Content -->
+
+
+
+<script src="script.js"></script>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

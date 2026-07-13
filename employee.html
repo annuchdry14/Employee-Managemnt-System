@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Employee Dashboard</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ================= SIDEBAR ================= -->
+
+<div class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-user-check"></i>
+
+<h2>EMS</h2>
+
+</div>
+
+<ul>
+
+<li class="active">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</li>
+
+<li>
+
+<i class="fa-solid fa-list-check"></i>
+
+My Tasks
+
+</li>
+
+<li>
+
+<i class="fa-solid fa-chart-line"></i>
+
+Performance
+
+</li>
+
+<li onclick="logout()">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</li>
+
+</ul>
+
+</div>
+
+<!-- ================= MAIN CONTENT ================= -->
+
+<div class="main-content">
+
+<header class="topbar">
+
+<div>
+
+<h1>Employee Dashboard</h1>
+
+<p>
+
+Welcome back! Here's your work overview.
+
+</p>
+
+</div>
+
+<div class="profile">
+
+<div>
+
+<h3>Employee</h3>
+
+<span>Team Member</span>
+
+</div>
+
+<img
+
+src="https://ui-avatars.com/api/?name=Employee&background=ff4fa3&color=ffffff"
+
+alt="Employee">
+
+</div>
+
+</header>
+
+<!-- ================= DASHBOARD ================= -->
+
+<div class="dashboard">
+
+<div class="card">
+
+<div class="card-icon">
+
+<i class="fa-solid fa-list-check"></i>
+
+</div>
+
+<div>
+
+<h3>My Tasks</h3>
+
+<p id="myTaskCount">0</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="card-icon">
+
+<i class="fa-solid fa-circle-check"></i>
+
+</div>
+
+<div>
+
+<h3>Completed</h3>
+
+<p id="myCompletedCount">0</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="card-icon">
+
+<i class="fa-solid fa-clock"></i>
+
+</div>
+
+<div>
+
+<h3>Pending</h3>
+
+<p id="myPendingCount">0</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="container">
+
+<div class="action-grid">
+
+<section class="box">
+
+<div class="section-title">
+
+<i class="fa-solid fa-user"></i>
+
+<h2>My Profile</h2>
+
+</div>
+
+<div class="admin-profile">
+
+<img
+
+src="https://ui-avatars.com/api/?name=Employee&background=ff4fa3&color=fff&size=180"
+
+alt="Employee">
+
+<h3>Employee</h3>
+
+<p>
+
+Track your assigned work, complete tasks, and monitor your productivity.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="box">
+
+<div class="section-title">
+
+<i class="fa-solid fa-chart-simple"></i>
+
+<h2>Quick Overview</h2>
+
+</div>
+
+<div class="overview">
+
+<div class="overview-item">
+
+<i class="fa-solid fa-list-check"></i>
+
+<div>
+
+<h4>Assigned Tasks</h4>
+
+<span>View all tasks</span>
+
+</div>
+
+</div>
+
+<div class="overview-item">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<div>
+
+<h4>Completed Work</h4>
+
+<span>Track finished tasks</span>
+
+</div>
+
+</div>
+
+<div class="overview-item">
+
+<i class="fa-solid fa-star"></i>
+
+<div>
+
+<h4>Performance</h4>
+
+<span>Keep improving</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+<!-- ================= ASSIGNED TASKS ================= -->
+
+<section class="box">
+
+    <div class="section-title">
+
+        <i class="fa-solid fa-list-check"></i>
+
+        <h2>Assigned Tasks</h2>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+
+                <th>Task</th>
+
+                <th>Priority</th>
+
+                <th>Status</th>
+
+                <th>Action</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="employeeTaskTable">
+
+        </tbody>
+
+    </table>
+
+</section>
+
+
+
+<!-- ================= LOWER SECTION ================= -->
+
+<div class="bottom-grid">
+
+    <!-- Recent Activity -->
+
+    <section class="box">
+
+        <div class="section-title">
+
+            <i class="fa-solid fa-clock-rotate-left"></i>
+
+            <h2>Recent Activity</h2>
+
+        </div>
+
+        <div class="activity">
+
+            <div class="activity-item">
+
+                <i class="fa-solid fa-list-check"></i>
+
+                <div>
+
+                    <h4>Task Assignment</h4>
+
+                    <p>Your assigned tasks will appear here automatically.</p>
+
+                </div>
+
+            </div>
+
+            <div class="activity-item">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <div>
+
+                    <h4>Complete Tasks</h4>
+
+                    <p>Mark tasks as completed after finishing your work.</p>
+
+                </div>
+
+            </div>
+
+            <div class="activity-item">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                <div>
+
+                    <h4>Track Progress</h4>
+
+                    <p>Monitor your productivity using the dashboard cards.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Productivity -->
+
+    <section class="box">
+
+        <div class="section-title">
+
+            <i class="fa-solid fa-bullseye"></i>
+
+            <h2>Productivity Tips</h2>
+
+        </div>
+
+        <div class="overview">
+
+            <div class="overview-item">
+
+                <i class="fa-solid fa-check"></i>
+
+                <div>
+
+                    <h4>Complete High Priority Tasks First</h4>
+
+                    <span>Increase overall efficiency.</span>
+
+                </div>
+
+            </div>
+
+            <div class="overview-item">
+
+                <i class="fa-solid fa-hourglass-half"></i>
+
+                <div>
+
+                    <h4>Update Task Status</h4>
+
+                    <span>Keep your progress up to date.</span>
+
+                </div>
+
+            </div>
+
+            <div class="overview-item">
+
+                <i class="fa-solid fa-award"></i>
+
+                <div>
+
+                    <h4>Stay Consistent</h4>
+
+                    <span>Complete your assigned work regularly.</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+
+        <i class="fa-solid fa-heart"></i>
+
+        Employee Management System
+
+        &nbsp;|&nbsp;
+
+        Employee Dashboard
+
+    </p>
+
+</footer>
+
+</div>
+
+<!-- End Main Content -->
+
+
+
+<script src="script.js"></script>
+
+<script src="employee.js"></script>
+
+</body>
+
+</html>

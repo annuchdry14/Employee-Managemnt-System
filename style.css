@@ -1,0 +1,978 @@
+/* ===================================================
+   EMPLOYEE MANAGEMENT SYSTEM
+   Dark Pink Glassmorphism Theme
+=================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins','Segoe UI',sans-serif;
+}
+
+:root{
+
+    --bg:#120812;
+    --bg2:#1d0d1b;
+    --bg3:#2c1325;
+
+    --card:rgba(255,255,255,.08);
+
+    --border:rgba(255,255,255,.12);
+
+    --primary:#ff4fa3;
+
+    --primary-dark:#d81b60;
+
+    --primary-light:#ff85c2;
+
+    --text:#ffffff;
+
+    --text-light:#f4d7e6;
+
+    --success:#22c55e;
+
+    --warning:#f59e0b;
+
+    --danger:#ef4444;
+
+}
+
+body{
+
+    background:
+    linear-gradient(
+    135deg,
+    var(--bg),
+    var(--bg2),
+    var(--bg3)
+    );
+
+    color:var(--text);
+
+    min-height:100vh;
+
+}
+
+
+/* ================= HEADER ================= */
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 40px;
+
+    background:rgba(255,255,255,.06);
+
+    backdrop-filter:blur(15px);
+
+    border-bottom:1px solid var(--border);
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+}
+
+header h1{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+    color:white;
+
+}
+
+/* ================= BUTTONS ================= */
+
+button{
+
+    background:
+    linear-gradient(
+    135deg,
+    var(--primary),
+    var(--primary-dark)
+    );
+
+    color:white;
+
+    border:none;
+
+    padding:12px 24px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 15px 35px
+    rgba(255,79,163,.35);
+
+}
+
+/* ================= LOGIN PAGE ================= */
+
+.login-container{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    background:
+    linear-gradient(
+    135deg,
+    #190b18,
+    #5b143b,
+    #ff4fa3
+    );
+
+}
+
+.login-container h1{
+
+    color:white;
+
+    font-size:40px;
+
+    margin-bottom:25px;
+
+}
+
+.login-box{
+
+    width:390px;
+
+    padding:35px;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:
+
+    0 20px 45px
+
+    rgba(0,0,0,.35);
+
+}
+
+.login-box h2{
+
+    color:white;
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+/* ================= INPUT ================= */
+
+input,
+select{
+
+    width:100%;
+
+    padding:14px;
+
+    margin:12px 0;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    color:white;
+
+    border-radius:12px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+input::placeholder{
+
+    color:#e8d2df;
+
+}
+
+select option{
+
+    color:black;
+
+}
+
+input:focus,
+select:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:
+
+    0 0 0 4px
+
+    rgba(255,79,163,.18);
+
+}
+
+/* ================= DASHBOARD ================= */
+
+.dashboard{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+    padding:30px 5%;
+
+}
+
+/* ================= CARD ================= */
+
+.card{
+
+    background:var(--card);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid var(--border);
+
+    border-left:5px solid var(--primary);
+
+    border-radius:18px;
+
+    padding:25px;
+
+    transition:.35s;
+
+    box-shadow:
+
+    0 10px 25px
+
+    rgba(0,0,0,.25);
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+
+    0 20px 40px
+
+    rgba(0,0,0,.35);
+
+}
+
+.card h3{
+
+    color:var(--text-light);
+
+    font-size:17px;
+
+}
+
+.card p{
+
+    margin-top:15px;
+
+    font-size:40px;
+
+    color:var(--primary-light);
+
+    font-weight:bold;
+
+}/* ================= MAIN CONTAINER ================= */
+
+.container{
+
+    width:90%;
+
+    margin:30px auto;
+
+}
+
+/* ================= BOX ================= */
+
+.box{
+
+    background:rgba(255,255,255,.07);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    margin-bottom:30px;
+
+    box-shadow:
+
+    0 15px 35px
+
+    rgba(0,0,0,.25);
+
+}
+
+.box h2{
+
+    color:white;
+
+    margin-bottom:20px;
+
+    font-size:24px;
+
+    border-left:5px solid var(--primary);
+
+    padding-left:12px;
+
+}
+
+/* ================= FORM ================= */
+
+form{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:20px;
+
+}
+
+label{
+
+    color:var(--text-light);
+
+    font-size:15px;
+
+    margin-bottom:5px;
+
+    display:block;
+
+}
+
+textarea{
+
+    width:100%;
+
+    min-height:120px;
+
+    padding:14px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    color:white;
+
+    border-radius:12px;
+
+    resize:vertical;
+
+    outline:none;
+
+}
+
+textarea:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 0 4px rgba(255,79,163,.18);
+
+}
+
+/* ================= TABLE ================= */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    overflow:hidden;
+
+    border-radius:16px;
+
+    margin-top:20px;
+
+}
+
+thead{
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    var(--primary),
+
+    var(--primary-dark)
+
+    );
+
+}
+
+thead th{
+
+    color:white;
+
+    font-size:15px;
+
+    letter-spacing:.5px;
+
+}
+
+th{
+
+    padding:16px;
+
+    text-align:center;
+
+}
+
+td{
+
+    padding:15px;
+
+    text-align:center;
+
+    border-bottom:
+
+    1px solid rgba(255,255,255,.08);
+
+}
+
+tbody tr{
+
+    background:rgba(255,255,255,.04);
+
+    transition:.3s;
+
+}
+
+tbody tr:nth-child(even){
+
+    background:rgba(255,255,255,.06);
+
+}
+
+tbody tr:hover{
+
+    background:
+
+    rgba(255,79,163,.12);
+
+    transform:scale(1.01);
+
+}
+
+/* ================= STATUS ================= */
+
+.status-active{
+
+    color:#22c55e;
+
+    font-weight:600;
+
+}
+
+.status-inactive{
+
+    color:#ef4444;
+
+    font-weight:600;
+
+}
+
+.status-pending{
+
+    color:#f59e0b;
+
+    font-weight:600;
+
+}
+
+/* ================= ACTION BUTTONS ================= */
+
+.edit{
+
+    background:#f59e0b;
+
+}
+
+.edit:hover{
+
+    background:#d97706;
+
+}
+
+.delete{
+
+    background:#ef4444;
+
+}
+
+.delete:hover{
+
+    background:#dc2626;
+
+}
+
+.complete{
+
+    background:#22c55e;
+
+}
+
+.complete:hover{
+
+    background:#16a34a;
+
+}
+
+.edit,
+.delete,
+.complete{
+
+    padding:10px 16px;
+
+    margin:3px;
+
+    border-radius:10px;
+
+    font-size:13px;
+
+}
+
+/* ================= SEARCH BAR ================= */
+
+.search-box{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-bottom:25px;
+
+}
+
+.search-box input{
+
+    flex:1;
+
+}
+
+.search-box button{
+
+    width:180px;
+
+}/* ================= FOOTER ================= */
+
+footer{
+
+    margin-top:40px;
+
+    padding:20px;
+
+    text-align:center;
+
+    color:#f3c9dc;
+
+    background:rgba(255,255,255,.05);
+
+    border-top:1px solid rgba(255,255,255,.10);
+
+}
+
+/* ================= PROFILE ================= */
+
+.profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.profile img{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    border:3px solid var(--primary);
+
+}
+
+.profile h4{
+
+    color:white;
+
+}
+
+.profile p{
+
+    color:#f3c9dc;
+
+    font-size:14px;
+
+}
+
+/* ================= STATISTICS ================= */
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+    margin-top:20px;
+
+}
+
+.stats .card{
+
+    text-align:center;
+
+}
+
+.stats .card i{
+
+    font-size:42px;
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+
+}
+
+/* ================= BADGES ================= */
+
+.badge{
+
+    display:inline-block;
+
+    padding:6px 14px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.badge-success{
+
+    background:rgba(34,197,94,.15);
+
+    color:#22c55e;
+
+}
+
+.badge-warning{
+
+    background:rgba(245,158,11,.15);
+
+    color:#f59e0b;
+
+}
+
+.badge-danger{
+
+    background:rgba(239,68,68,.15);
+
+    color:#ef4444;
+
+}
+
+/* ================= HOVER EFFECT ================= */
+
+.card,
+.box,
+button,
+table{
+
+    transition:.35s ease;
+
+}
+
+.box:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+    0 20px 40px
+
+    rgba(255,79,163,.18);
+
+}
+
+/* ================= LINKS ================= */
+
+a{
+
+    color:var(--primary-light);
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+a:hover{
+
+    color:white;
+
+}
+
+/* ================= SCROLLBAR ================= */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#160b14;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:linear-gradient(
+
+    var(--primary),
+
+    var(--primary-dark)
+
+    );
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#ff85c2;
+
+}
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.card{
+
+    animation:fadeIn .6s ease;
+
+}
+
+.box{
+
+    animation:fadeIn .7s ease;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px){
+
+.dashboard{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+form{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+header{
+
+flex-direction:column;
+
+gap:15px;
+
+padding:20px;
+
+text-align:center;
+
+}
+
+header h1{
+
+font-size:22px;
+
+}
+
+.dashboard{
+
+grid-template-columns:1fr;
+
+padding:20px;
+
+}
+
+.container{
+
+width:95%;
+
+}
+
+.box{
+
+padding:20px;
+
+}
+
+.login-box{
+
+width:90%;
+
+}
+
+.search-box{
+
+flex-direction:column;
+
+}
+
+.search-box button{
+
+width:100%;
+
+}
+
+table{
+
+display:block;
+
+overflow-x:auto;
+
+white-space:nowrap;
+
+font-size:13px;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+.profile{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.login-container h1{
+
+font-size:30px;
+
+}
+
+.card p{
+
+font-size:30px;
+
+}
+
+.box h2{
+
+font-size:20px;
+
+}
+
+header{
+
+padding:15px;
+
+}
+
+}
+
+/* ================= END OF FILE ================= */
