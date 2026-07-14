@@ -1,43 +1,47 @@
-# 🌸 Employee Management System
+# 🚀 Task Tracking Portal
 
-A modern **Employee Management System** built using **HTML, CSS, and JavaScript**. The application provides separate dashboards for administrators and employees, allowing efficient employee management and task tracking through a clean and responsive user interface.
+A modern **Task Tracking Portal** developed using **HTML, CSS, and JavaScript** during my internship at **Interns of Industry**. The application provides separate dashboards for administrators and employees, enabling efficient task assignment, tracking, and management through a responsive and user-friendly interface.
 
 ---
 
-## 📌 Features
+## 📖 About the Project
 
-### 👨‍💼 Admin Module
+The Task Tracking Portal is designed to simplify task management within an organization. It allows administrators to manage employees, assign tasks, and monitor progress, while employees can view their assigned tasks and update their completion status.
+
+This project demonstrates practical implementation of front-end web development concepts, including responsive UI design, DOM manipulation, and local data management.
+
+---
+
+## ✨ Features
+
+### 👨‍💼 Admin Panel
 - Secure Admin Login
-- Dashboard with statistics
-- Add new employees
-- View employee list
-- Assign tasks to employees
-- Set task priority (Low, Medium, High)
-- Set task status
-- Manage all tasks
-- Delete employees
-- Logout functionality
+- Dashboard with Task Statistics
+- Add & Manage Employees
+- Assign Tasks to Employees
+- View All Assigned Tasks
+- Monitor Task Progress
+- Logout Functionality
 
-### 👩‍💻 Employee Module
+### 👩‍💻 Employee Panel
 - Secure Employee Login
-- View assigned tasks
-- Update task status
-- View completed tasks
-- Track pending tasks
-- Logout functionality
+- View Assigned Tasks
+- Update Task Status
+- Track Completed & Pending Tasks
+- Logout Functionality
 
 ---
 
 ## 🎨 User Interface
 
-- Modern Dark Pink Theme
-- Responsive Design
+- Modern Dashboard Design
+- Dark Pink Theme
+- Responsive Layout
 - Glassmorphism Effects
 - Interactive Dashboard Cards
-- Animated Buttons
 - Stylish Tables
 - Sidebar Navigation
-- Mobile Friendly Layout
+- Smooth Hover Animations
 
 ---
 
@@ -55,7 +59,7 @@ A modern **Employee Management System** built using **HTML, CSS, and JavaScript*
 ## 📂 Project Structure
 
 ```
-Employee-Management-System/
+Task-Tracking-Portal/
 │
 ├── index.html
 ├── admin.html
@@ -74,27 +78,21 @@ Employee-Management-System/
 
 ## 🚀 Getting Started
 
-### 1. Clone the Repository
+### Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/Employee-Management-System.git
+git clone https://github.com/annuchdry14/Task-Tracking-Portal.git
 ```
 
-### 2. Open the Project
+### Open the Project
 
-Open the project folder in **Visual Studio Code**.
+Open the project folder in your preferred code editor (Visual Studio Code recommended).
 
-### 3. Run the Application
+### Run the Application
 
-Simply open
+Open **index.html** in your web browser.
 
-```
-index.html
-```
-
-in your browser.
-
-No additional installation is required.
+No additional installation or dependencies are required.
 
 ---
 
@@ -103,38 +101,36 @@ No additional installation is required.
 ### Admin
 
 ```
-Username : admin
-Password : admin123
+Username: admin
+Password: admin123
 ```
 
 ### Employee
 
-Use the employee credentials created by the administrator.
+Employees can log in using the credentials created by the administrator.
 
 ---
 
-## 📊 Dashboard Features
+## 📊 Modules
 
 ### Admin Dashboard
 
-- Employee Statistics
-- Task Statistics
 - Employee Management
 - Task Assignment
 - Task Monitoring
+- Dashboard Statistics
 
 ### Employee Dashboard
 
-- Assigned Tasks
-- Completed Tasks
-- Pending Tasks
-- Task Status Updates
+- View Assigned Tasks
+- Update Task Status
+- Monitor Task Progress
 
 ---
 
 ## 📱 Responsive Design
 
-The application works on:
+The application is optimized for:
 
 - Desktop
 - Laptop
@@ -143,30 +139,14 @@ The application works on:
 
 ---
 
-## 💡 Future Improvements
-
-- Database Integration (MySQL)
-- PHP/Node.js Backend
-- Authentication System
-- Email Notifications
-- Search Employees
-- Filter Tasks
-- User Profile
-- Task Deadline
-- File Upload
-- Charts & Analytics
-- Dark/Light Mode
-- Role-Based Authentication
-
----
-
 ## 📸 Screenshots
 
-Add screenshots of:
+You can add screenshots of:
 
 - Login Page
 - Admin Dashboard
 - Employee Dashboard
+- Task Assignment Page
 
 inside a folder named:
 
@@ -182,55 +162,67 @@ screenshots/login.png
 screenshots/admin-dashboard.png
 
 screenshots/employee-dashboard.png
+
+screenshots/task-page.png
 ```
 
 ---
 
-## 🤝 Contributing
+## 📚 Learning Outcomes
 
-Contributions are welcome.
+This project helped me improve my knowledge of:
 
-1. Fork the repository
-2. Create a new branch
+- HTML5 Structure
+- CSS3 Styling
+- Responsive Web Design
+- JavaScript DOM Manipulation
+- Event Handling
+- Local Storage
+- UI/UX Design Principles
+- Front-End Project Development
 
-```bash
-git checkout -b feature-name
-```
+---
 
-3. Commit changes
+## 🔮 Future Enhancements
 
-```bash
-git commit -m "Added new feature"
-```
+- Database Integration (MySQL/MongoDB)
+- User Authentication
+- Email Notifications
+- Search & Filter Tasks
+- Task Deadlines
+- File Attachments
+- Charts & Analytics
+- Dark/Light Mode
+- Backend Integration (Node.js/PHP)
 
-4. Push the branch
+---
 
-```bash
-git push origin feature-name
-```
+## 🤝 Acknowledgement
 
-5. Create a Pull Request
+This project was developed as part of my internship at **Interns of Industry**. The experience provided valuable exposure to real-world project development and helped strengthen my front-end development skills.
 
 ---
 
 ## 👩‍💻 Author
 
-**Anushka Chaudhary
+**Anushka Chaudhary**
 
- BCA Student
+Bachelor of Computer Applications (BCA) Student
 
----
-
-## 📜 License
-
-This project is developed for educational purposes.
-
-Feel free to use and modify it for learning.
+📌 GitHub: https://github.com/annuchdry14
 
 ---
 
-## ⭐ Support
+## ⭐ Repository
 
 If you found this project useful, consider giving it a ⭐ on GitHub.
 
-It helps others discover the project and motivates future improvements.
+Repository Link:
+https://github.com/annuchdry14/Task-Tracking-Portal
+
+---
+
+## 📄 License
+
+This project is created for educational and learning purposes.
+Feel free to use, modify, and enhance it for your own learning.
